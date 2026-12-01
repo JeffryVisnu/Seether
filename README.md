@@ -1,16 +1,41 @@
-# seether
+# 🌦️ Seether
 
-A new Flutter project.
+Aplikasi cuaca berbasis **Flutter** yang menampilkan kondisi cuaca terkini sesuai lokasi pengguna, memakai data dari [OpenWeatherMap](https://openweathermap.org/api).
 
-## Getting Started
+## ✨ Fitur
 
-This project is a starting point for a Flutter application.
+- Splash screen dan halaman login
+- Deteksi lokasi otomatis (GPS) atau pilih lokasi manual
+- Informasi cuaca terkini dan detail cuaca per lokasi
+- Side menu, halaman feedback, syarat & ketentuan, dan info versi
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Teknologi
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter (Dart)
+- `http` untuk memanggil OpenWeatherMap API
+- `geolocator` & `location` untuk mendapatkan lokasi pengguna
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Menjalankan Secara Lokal
+
+```bash
+git clone https://github.com/JeffryVisnu/Seether.git
+cd Seether
+flutter pub get
+flutter run
+```
+
+Pastikan emulator atau perangkat Android/iOS sudah terhubung dan izin lokasi diaktifkan.
+
+## 📁 Struktur Singkat
+
+```
+lib/
+├── main.dart          Entry point
+├── SplashScreen.dart  Splash screen
+├── login.dart         Halaman login
+├── utama.dart         Halaman utama (cuaca terkini)
+├── location.dart, pilLoc.dart, noLoc.dart   Pengaturan lokasi
+├── detail.dart, detail_loc.dart             Detail cuaca
+├── api/cuaca.dart     Pemanggilan API cuaca
+└── model/class.dart   Model data
+```
