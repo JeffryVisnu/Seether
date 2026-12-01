@@ -18,8 +18,8 @@ Aplikasi cuaca berbasis **Flutter** yang menampilkan kondisi cuaca terkini sesua
 ## 🚀 Menjalankan Secara Lokal
 
 ```bash
-git clone https://github.com/JeffryVisnu/Seether.git
-cd Seether
+git clone https://github.com/JeffryVisnu/seether-weather-app.git
+cd seether-weather-app
 flutter pub get
 flutter run
 ```
